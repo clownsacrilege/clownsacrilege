@@ -1,9 +1,8 @@
 <img width="1000" alt="halloweendivider" src="https://github.com/user-attachments/assets/2c4d8c1c-686f-4622-a900-928ac3044ceb" />
 
   **<p align="center"> GABRIEL CASTLE 𖦹 HE/HIM 𖦹 2006 </p>**
- _<p align="center">freely c+h & inspo \ <ins>no rp</ins> \ 17+ frq only</p>_
 
- <p align="center"> hi im gabe and im infecting your device with my evil clown computer virus. im like if gamzeekrismadotsukilain was a real boy. i love doubles im building an army. moderate support needs physically+mentally disabled. currently struggling thru a sculpture bfa at a major art university + i go on ponytown as background noise. i am a nervous person sorry in advance if i leave in the middle of interacting with you. no proship/adjacent internet subcultures and i block/hide freely. okay i love you byebye 🏠🌈</p>
+ <p align="center"> hi im gabe :) i like aberrations, glitches, simulacra, symbols, and vestiges. moderate support needs physically+mentally disabled. currently struggling thru a sculpture bfa at a major art university + i go on ponytown as background noise. freely c+h & inspo and 18+ frq only. i also like watching people because im nosy 👁️👁️ i block/hide freely. okay i love you byebye 🏠🌈</p>
 
 
 
