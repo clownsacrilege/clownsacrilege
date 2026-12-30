@@ -2,7 +2,7 @@
 
   **<p align="center"> GABRIEL CASTLE 𖦹 HE/HIM 𖦹 2006 </p>**
 
- <p align="center"> hi im gabe :) i like aberrations, glitches, simulacra, symbols, and vestiges. moderate support needs physically+mentally disabled. currently struggling thru a sculpture bfa at a major art university + i go on ponytown as background noise. freely c+h & inspo and 18+ frq only. i also like watching people because im nosy 👁️👁️ i block/hide freely. okay i love you byebye 🏠🌈</p>
+ <p align="center"> hi im gabe :) i like aberrations, glitches, simulacra, symbols, and vestiges. moderate support needs physically+mentally disabled. currently struggling thru a sculpture bfa at a major art university + i go on ponytown as background noise. im like if gamzeekrismadotsukilain was a real boy. freely c+h & inspo and 18+ frq only. i also like watching people because im nosy 👁️👁️ i block/hide freely. okay i love you byebye 🏠🌈</p>
 
 
 
